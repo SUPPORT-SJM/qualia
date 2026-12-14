@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>クオリア はじめの4本（PPTB）</title>
+<meta name="claude:search" content="入会したばかりの人が4本の動画を順番に見て感想を書くページです。感想を記録すると、グループLINEに貼る報告の文章をコピーでき、次の動画へ進めます。生成り色の地に深い緑の落ち着いた見た目で、進み具合を丸印で示します。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ec; --card:#ffffff; --ink:#1f2a2e; --sub:#5d6a6e; --muted:#9aa3a5;
+  --accent:#1d5856; --accent-soft:#e6efee; --gold:#b39a62; --line:#e7e2d7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;
+  line-height:1.8;-webkit-font-smoothing:antialiased;min-height:100vh}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+.brand{font-family:"Noto Serif JP",serif;font-weight:600;letter-spacing:.12em;font-size:15px}
+.brand small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:400;
+  font-size:11px;letter-spacing:.2em;color:var(--muted)}
+.dots{display:flex;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--line);transition:background .4s}
+.dot.done{background:var(--accent)} .dot.now{background:var(--gold)}
+.demo{font-size:12px;color:var(--sub);background:#fff8e6;border:1px solid #efe2bd;
+  border-radius:10px;padding:8px 12px;margin-bottom:20px}
+.card{background:var(--card);border-radius:20px;padding:32px 26px;
+  box-shadow:0 1px 2px rgba(31,42,46,.04),0 12px 32px rgba(31,42,46,.06);
+  animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+h1{font-family:"Noto Serif JP",serif;font-weight:600;font-size:26px;line-height:1.5;letter-spacing:.04em}
+.rule{width:36px;height:2px;background:var(--gold);margin:18px 0 20px}
+.lead{color:var(--sub);font-size:15px}
+label{display:block;font-size:13px;color:var(--sub);margin:26px 0 8px;letter-spacing:.05em}
+input[type=text],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);
+  background:#fbfaf7;border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+  outline:none;transition:border-color .2s,box-shadow .2s}
+input[type=text]:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+textarea{min-height:170px;resize:vertical;line-height:1.8}
+.btn{display:block;width:100%;margin-top:22px;font:inherit;font-weight:500;font-size:16px;
+  letter-spacing:.06em;color:#fff;background:var(--accent);border:0;border-radius:14px;
+  padding:16px;cursor:pointer;transition:opacity .2s,transform .1s}
+.btn:active{transform:scale(.99)} .btn:disabled{opacity:.35;cursor:default}
+.step-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.num{font-family:"Noto Serif JP",serif;color:var(--gold);font-size:14px;letter-spacing:.1em}
+.kind{font-size:12px;color:var(--accent);background:var(--accent-soft);border-radius:99px;padding:2px 10px}
+h2{font-family:"Noto Serif JP",serif;font-weight:600;font-size:21px;line-height:1.6;margin-bottom:18px}
+.video{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#1f2a2e}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video .empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  color:#c9cfd0;font-size:14px;text-align:center;padding:20px}
+.hint{font-size:12px;color:var(--muted);margin-top:8px}
+.count{text-align:right;font-size:12px;color:var(--muted);margin-top:6px}
+.list{margin-top:28px}
+.item{display:flex;align-items:center;gap:14px;padding:14px 4px;border-top:1px solid var(--line);font-size:14px}
+.item:last-child{border-bottom:1px solid var(--line)}
+.mark{flex:none;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:12px;border:1px solid var(--line);color:var(--muted)}
+.item.done .mark{background:var(--accent);border-color:var(--accent);color:#fff}
+.item.now .mark{border-color:var(--gold);color:var(--gold)}
+.item .t{flex:1;color:var(--sub)} .item.now .t{color:var(--ink);font-weight:500}
+.item .s{font-size:12px;color:var(--muted)}
+details{margin-top:4px} summary{cursor:pointer;font-size:12px;color:var(--accent)}
+details p{font-size:13px;color:var(--sub);white-space:pre-wrap;margin-top:6px}
+.finish{text-align:center;padding:44px 26px}
+.finish .seal{width:64px;height:64px;margin:0 auto 22px;border-radius:50%;border:1px solid var(--gold);
+  display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:"Noto Serif JP",serif;font-size:22px}
+.finish .rule{margin:18px auto 20px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:#fff;
+  font-size:14px;padding:12px 20px;border-radius:99px;opacity:0;transition:opacity .3s;pointer-events:none}
+.toast.show{opacity:.92}
+
+.checks{display:flex;gap:10px;margin:16px 0 4px;flex-wrap:wrap}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);background:#fbfaf7;
+  border:1px solid var(--line);border-radius:99px;padding:6px 14px;transition:all .3s}
+.chk i{width:16px;height:16px;border-radius:50%;border:1px solid var(--line);display:inline-flex;
+  align-items:center;justify-content:center;font-style:normal;font-size:10px;color:#fff}
+.chk.on{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+.chk.on i{background:var(--accent);border-color:var(--accent)}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.btn.small{display:inline-block;width:auto;padding:10px 18px;font-size:14px;margin-top:14px}
+.locked{opacity:.45;pointer-events:none}
+.report{margin-top:26px;border:1px solid var(--line);border-radius:16px;padding:20px;background:#fbfaf7;animation:rise .5s ease both}
+.report h3{font-family:"Noto Serif JP",serif;font-weight:600;font-size:17px;margin-bottom:6px}
+.report pre{white-space:pre-wrap;font:inherit;font-size:14px;color:var(--ink);background:#fff;
+  border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:12px;max-height:260px;overflow:auto}
+.report .say{font-size:13px;color:var(--sub)}
+.modal{position:fixed;inset:0;background:rgba(20,28,30,.72);display:flex;align-items:center;justify-content:center;
+  padding:20px;z-index:10;animation:fade .3s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.modal .box{width:100%;max-width:820px;background:var(--card);border-radius:18px;padding:18px}
+.modal .bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:14px}
+.modal .x{font:inherit;background:none;border:0;color:var(--sub);cursor:pointer;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">はじめの4本<small>QUALIA ・ PPTB</small></div>
+    <div class="dots" id="dots"></div>
+  </header>
+  <main id="app"></main>
+</div>
+<div class="toast" id="toast"></div>
+<div id="modal"></div>
+
+<script>
+/* ===== 設定（ここだけ書きかえれば動画が変わります） ===== */
+const CONFIG = {
+  videos: [
+    { kind: "P（プラン）",            title: "報酬プランの説明（仮の名前）",              youtube: "-0--nYneGfY" },
+    { kind: "P（プロダクト）",       title: "プロダクト（製品）の動画（仮の名前）",       youtube: "JXoPf4bFJqQ" },
+    { kind: "T（徹底理解）",         title: "クオリアの徹底理解　8人の決断",              youtube: "w3rFjbZNOBY" },
+    { kind: "B（ビジネスマニュアル）", title: "ビジネスマニュアル　これから始めるあなたへ", youtube: "ImoB4epn6WM" }
+  ],
+  // 特進クラスの動画。保存だけしてあります。open を true にすると、4本を見終わった人の画面に「見る」ボタンが出ます。
+  bonus: { title: "特進クラスの動画", youtube: "XJK8QA1dqh4", open: false }
+};
+/* =============================================================== */
+
+const KEY = "qualia_pptb_v1";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const V = CONFIG.videos, N = V.length;
+let state = load();
+
+function load(){
+  try{ const s = JSON.parse(localStorage.getItem(KEY)); if(s && Array.isArray(s.steps)) return s; }catch(e){}
+  return null;
+}
+function save(){ localStorage.setItem(KEY, JSON.stringify(state)); }
+function fresh(){ return { startedAt: new Date().toISOString(), steps: V.map(()=>({watched:false, text:"", doneAt:"", copied:false})) }; }
+const doneCount = () => state ? state.steps.findIndex(s=>!s.doneAt) === -1 ? N : state.steps.findIndex(s=>!s.doneAt) : -1;
+const md = iso => { const d = new Date(iso); return (d.getMonth()+1)+"月"+d.getDate()+"日"; };
+
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),2200); }
+async function copy(text){
+  try{ await navigator.clipboard.writeText(text); return true; }
+  catch(e){
+    const ta=document.createElement("textarea"); ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select(); let ok=false; try{ ok=document.execCommand("copy"); }catch(_){}
+    ta.remove(); return ok;
+  }
+}
+
+function dots(){
+  const n = doneCount();
+  $("#dots").innerHTML = V.map((_,i)=>`<span class="dot ${i<n?"done":i===n?"now":""}"></span>`).join("");
+}
+
+function render(){
+  dots();
+  if(!state) return welcome();
+  const n = doneCount();
+  if(n >= N) return finish();
+  step(n);
+}
+
+function welcome(){
+  $("#app").innerHTML = `<section class="card">
+    <h1>ようこそ。<br>まずは4本の動画から。</h1>
+    <div class="rule"></div>
+    <p class="lead">1本ずつ動画を見て、感想を書いてください。<br>
+    感想を書くと、グループLINEに送る報告の文章ができて、次の動画が見られるようになります。</p>
+    <p class="hint">見た印と感想は、この端末のブラウザの中にだけ残ります。別のスマホやブラウザでは引きつがれません。</p>
+    <button class="btn" id="go">はじめる</button>
+  </section>`;
+  $("#go").onclick = ()=>{ state = fresh(); save(); render(); };
+}
+
+function reportText(i){
+  const s = state.steps[i], v = V[i];
+  let t = `【はじめの4本　${i+1}本目】見ました\n動画：${v.title}\n\n感想：\n${s.text}`;
+  t += i+1 < N ? `\n\n次は${i+2}本目「${V[i+2-1].title}」を見ます。` : `\n\nこれで4本すべて見終わりました。`;
+  return t;
+}
+function summaryText(){
+  const lines = [`【はじめの4本　感想まとめ】`, `${md(state.startedAt)}にはじめて、${md(state.steps[N-1].doneAt)}に4本すべて見終わりました。`];
+  V.forEach((v,i)=>{ lines.push("", `${i+1}本目　${v.title}（${md(state.steps[i].doneAt)}）`, state.steps[i].text); });
+  return lines.join("\n");
+}
+
+function listHtml(current){
+  return `<div class="list">` + V.map((v,i)=>{
+    const s = state.steps[i], done = !!s.doneAt, now = i===current;
+    return `<div class="item ${done?"done":now?"now":""}">
+      <span class="mark">${done?"✓":i+1}</span>
+      <div class="t">${esc(v.title)}
+        ${done?`<details><summary>報告の文章を見る・コピーする</summary><p>${esc(reportText(i))}</p>
+          <button class="btn ghost small" data-copy="${i}">もう一度コピーする</button></details>`:""}</div>
+      <span class="s">${done?md(s.doneAt)+"に見ました":now?"いまここ":"まだ"}</span>
+    </div>`;
+  }).join("") + `</div>`;
+}
+function bindCopyAgain(){
+  document.querySelectorAll("[data-copy]").forEach(b=> b.onclick = async ()=>{
+    toast(await copy(reportText(+b.dataset.copy)) ? "コピーしました" : "コピーできませんでした。文章を長押しして選んでください");
+  });
+}
+
+let player = null;
+function videoHtml(v){
+  return v.youtube ? `<div class="video"><div id="yt"></div></div>`
+    : `<div class="video"><div class="empty">動画のURLが入ると、ここに表示されます</div></div>`;
+}
+function mountPlayer(id, onEnd){
+  player = null;
+  const make = ()=>{
+    player = new YT.Player("yt", { host:"https://www.youtube-nocookie.com", videoId:id,
+      playerVars:{ rel:0, playsinline:1, origin: location.origin },
+      events:{ onStateChange: e => { if(e.data === YT.PlayerState.ENDED) onEnd(); } } });
+  };
+  if(window.YT && YT.Player) return make();
+  window.onYouTubeIframeAPIReady = make;
+  if(!document.getElementById("ytapi")){
+    const s=document.createElement("script"); s.id="ytapi"; s.src="https://www.youtube.com/iframe_api";
+    s.onerror = ()=>{ const el=$("#yt"); if(el) el.outerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0&playsinline=1" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`; };
+    document.head.appendChild(s);
+  }
+}
+
+function step(i){
+  const v = V[i], s = state.steps[i];
+  const draftKey = KEY+"_draft_"+i;
+  $("#app").innerHTML = `<section class="card">
+    <div class="step-head"><span class="num">${i+1}本目 ／ ${N}本</span><span class="kind">${esc(v.kind)}</span></div>
+    <h2>${esc(v.title)}</h2>
+    ${videoHtml(v)}
+    <div class="checks">
+      <span class="chk" id="c1"><i>✓</i>動画を最後まで見た</span>
+      <span class="chk" id="c2"><i>✓</i>感想を書いた</span>
+    </div>
+    <button class="btn ghost" id="watched">最後まで見ました</button>
+    <p class="hint">動画が最後まで進むと、自動で印がつきます。</p>
+    <div id="memoArea">
+      <label for="memo">感想</label>
+      <textarea id="memo" placeholder="印象に残ったこと、自分ならどう使うか、など自由に書いてください。"></textarea>
+      <div class="count" id="cnt">0文字</div>
+      <button class="btn" id="rec" disabled>感想を記録する</button>
+    </div>
+    <div id="rep"></div>
+    ${listHtml(i)}
+  </section>`;
+  bindCopyAgain();
+  const memo=$("#memo"), rec=$("#rec");
+  memo.value = localStorage.getItem(draftKey) || "";
+  const paint = ()=>{
+    $("#c1").classList.toggle("on", s.watched);
+    $("#c2").classList.toggle("on", !!s.doneAt);
+    $("#watched").hidden = s.watched;
+    $("#memoArea").classList.toggle("locked", !s.watched || !!s.doneAt);
+    $("#cnt").textContent = memo.value.length+"文字";
+    rec.disabled = !s.watched || !memo.value.trim();
+  };
+  const markWatched = ()=>{ if(s.watched) return; s.watched = true; save(); paint(); toast("見た印をつけました"); };
+  $("#watched").onclick = markWatched;
+  memo.oninput = ()=>{ localStorage.setItem(draftKey, memo.value); paint(); };
+  rec.onclick = ()=>{
+    s.text = memo.value.trim(); s.doneAt = new Date().toISOString(); save();
+    localStorage.removeItem(draftKey); paint(); dots(); showReport(i);
+  };
+  if(v.youtube) mountPlayer(v.youtube, markWatched);
+  paint();
+}
+
+function showReport(i){
+  const last = i+1 >= N;
+  $("#rep").innerHTML = `<div class="report">
+    <h3>グループLINEに報告してください</h3>
+    <p class="say">下の文章をコピーして、グループLINEに貼って送ってください。</p>
+    <pre>${esc(reportText(i))}</pre>
+    <button class="btn" id="cp">報告の文章をコピーする</button>
+    <button class="btn ghost" id="nx" disabled>${last?"見終わりの画面へ":"次の動画へ進む"}</button>
+  </div>`;
+  $("#cp").onclick = async ()=>{
+    const ok = await copy(reportText(i));
+    state.steps[i].copied = true; save(); $("#nx").disabled = false;
+    toast(ok ? "コピーしました。グループLINEに貼ってください" : "コピーできませんでした。文章を長押しして選んでください");
+  };
+  $("#nx").onclick = ()=>{ window.scrollTo({top:0,behavior:"smooth"}); render(); };
+  $("#rep").scrollIntoView({behavior:"smooth", block:"start"});
+}
+
+function finish(){
+  const b = CONFIG.bonus;
+  $("#app").innerHTML = `<section class="card finish">
+    <div class="seal">了</div>
+    <h1>4本すべて、見終わりました。</h1>
+    <div class="rule"></div>
+    <p class="lead">4本の感想をまとめた文章です。<br>コピーして、グループLINEに送ってください。</p>
+    <div class="report" style="text-align:left"><pre>${esc(summaryText())}</pre>
+      <button class="btn" id="cpall">4本の感想をまとめてコピーする</button></div>
+    ${b && b.open && b.youtube ? `<button class="btn ghost" id="bonus">${esc(b.title)}を見る</button>` : ""}
+  </section>
+  <section class="card" style="margin-top:20px">${listHtml(-1)}</section>`;
+  bindCopyAgain();
+  $("#cpall").onclick = async ()=> toast(await copy(summaryText()) ? "コピーしました。グループLINEに貼ってください" : "コピーできませんでした。文章を長押しして選んでください");
+  const bb = $("#bonus");
+  if(bb) bb.onclick = ()=>{
+    $("#modal").innerHTML = `<div class="modal"><div class="box">
+      <div class="bar"><strong>${esc(b.title)}</strong><button class="x" id="close">閉じる</button></div>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.youtube)}?rel=0&playsinline=1" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    </div></div>`;
+    $("#close").onclick = ()=> $("#modal").innerHTML = "";
+  };
+}
+
+render();
+</script>
+</body>
+</html>
