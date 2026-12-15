@@ -264,7 +264,7 @@ function step(i){
     $("#c1").classList.toggle("on", s.watched);
     $("#c2").classList.toggle("on", !!s.doneAt);
     $("#watched").hidden = s.watched;
-    $("#memoArea").classList.toggle("locked", !s.watched || !!s.doneAt);
+    $("#memoArea").classList.toggle("locked", !!s.doneAt);
     $("#cnt").textContent = memo.value.length+"文字";
     rec.disabled = !s.watched || !memo.value.trim();
   };
